@@ -1,0 +1,16 @@
+TẠO USB BOOT - HƯỚNG DẪN CÀI
+
+1. Kéo "Tạo USB Boot" vào thư mục Applications (Ứng dụng).
+2. Mở app. Lần đầu macOS sẽ chặn vì app chưa được Apple chứng nhận: bấm Xong (đừng bấm Chuyển vào Thùng rác).
+3. Vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống, bấm "Vẫn mở" rồi nhập mật khẩu máy.
+   Chỉ làm một lần trên mỗi máy.
+   (macOS 13, 14: có thể bấm chuột phải vào app > Mở.)
+
+YÊU CẦU
+- macOS 13 trở lên, chip Intel hoặc chip Apple (M1 trở lên).
+
+LƯU Ý
+- Ghi USB sẽ xóa sạch ổ hoặc phân vùng được chọn. Hãy xem đúng tên ổ khi app hỏi lại.
+- USB cài Windows chỉ khởi động được trên máy có UEFI.
+
+App kèm wimlib-imagex 1.14.5 (GPLv3 trở lên). Mã nguồn: https://wimlib.net

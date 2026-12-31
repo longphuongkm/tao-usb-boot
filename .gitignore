@@ -1,0 +1,9 @@
+*.app
+*.dmg
+*.iso
+*.wim
+*.esd
+*.swm
+*.img
+.DS_Store
+giao-dien*.png
